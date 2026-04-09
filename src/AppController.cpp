@@ -13,7 +13,7 @@
 
 void AppController::run()
 {
-    std::string filename = "weather_data_EU_1980-2019_temp_only.csv";
+    std::string filename = "data/weather_data_EU_1980-2019_temp_only.csv";
     std::map<std::string, std::string> countries = getAvailableCountryCodes();
     DataProcessor processor;
 
